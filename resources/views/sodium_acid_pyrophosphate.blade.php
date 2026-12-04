@@ -1,4 +1,4 @@
-@extends('layouts.layout')
+﻿@extends('layouts.layout')
 
 @section('seo')
     <title>Sodium Acid Pyrophosphate (SAPP) Bulk Manufacturer</title>
@@ -17,7 +17,7 @@
   page title 
 =========================== -->
 <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-    <div class="bg-img"><img src="assets/images/" alt="background"></div>
+    <div class="bg-img"><img src="{{ asset('assets/images/product-banner-bg.svg') }}" alt="background"></div>
       <div class="container">
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
@@ -60,14 +60,9 @@
           <div class="pricing-widget-layout1 mb-30">
             <h5 class="pricing-title">Product Details:</h5>
             <ul class="pricing-list list-unstyled mb-0">
-              <li><span> Storage</span><span> Room Temperature</span></li>
-              <li><span> Solubility </span><span>Clear </span></li>
-              <li><span> Other Names </span><span>DiSodium DiPhosphate,<br>DiSodium Dihydrogen<br>Diphosphate
-              </span></li>
-              <li><span> Classification </span><span>  Inorganic Chemicals </span></li>
-              <li><span> Chemical Name </span><span> Sodium Acid <br>Pyro Phosphate</span></li>
-              <li><span> CAS No </span><span> 7758-16-9 </span></li>
-              <li><span> Grade </span><span> Industrial Grade </span></li>
+              <li><span>Chemical Formula :</span><span> Na2H2P2O7</span></li>
+              <li><span>Molecular Weight :</span><span> 222 g/ Mol</span></li>
+              <li><span>Grade :</span><span> Pure &amp; Technical</span></li>
             </ul>
           </div> 
           <button type="submit" class="btn btn-secondary btn-block btn-xhight" style="margin-top:-70px;"w>
@@ -238,6 +233,45 @@
           </tr>
         </table>
       </div><!-- /.col-12 --> 
+
+      <div class="col-12 fancybox-container" id="product-specifications">
+        <h6 class="heading-title color-white">Product Specifications</h6>
+        <table>
+          <tr><td>Product Name</td><td>Sodium Acid Pyro Phosphate Anhydrous.</td></tr>
+          <tr><td>Other Names</td><td>Disodium Dihydrogen Pyrophosphate, Disodium Dihydrogen Diphosphate, Acid Sodium Pyrophosphate.</td></tr>
+          <tr><td>Chemical Formula</td><td>Na2H2P2O7</td></tr>
+          <tr><td>Molecular Weight</td><td>222 g/ Mol</td></tr>
+        </table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Pure Grade Specifications</h6>
+<table>
+  <tr><th>Sr. no.</th><th>Parameters</th><th>Specifications</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White Powder</td></tr>
+  <tr><td>2.</td><td>pH of 2% Sol.</td><td>4.00 – 4.8</td></tr>
+  <tr><td>3.</td><td>Phosphate (as P2O5) on dry basis</td><td>62.00% Min.</td></tr>
+  <tr><td>4.</td><td>Loss on Drying 105oC for 4Hrs.</td><td>0.5% Max.</td></tr>
+  <tr><td>5.</td><td>Chloride (as cl)</td><td>0.01 % Max.</td></tr>
+  <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+  <tr><td>7.</td><td>Iron as fe</td><td>0.001% Max.</td></tr>
+  <tr><td>8.</td><td>Heavy Metals ( As Pb)</td><td>0.001% Max.</td></tr>
+  <tr><td>9.</td><td>Arsenic (as As)</td><td>0.0003% Max.</td></tr>
+  <tr><td>10.</td><td>Fluoride (as F)</td><td>0.001% Max.</td></tr>
+  <tr><td>11.</td><td>Sulphate as (SO4)</td><td>0.002% Max.</td></tr>
+  <tr><td>12.</td><td>Assay (on dry basis)</td><td>99.00 % Min.</td></tr>
+</table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Technical Grade Specifications</h6>
+<table>
+  <tr><th>Sr. no.</th><th>Parameters</th><th>Specifications</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White Powder</td></tr>
+  <tr><td>2.</td><td>pH of 2% Sol.</td><td>4.00 – 4.8</td></tr>
+  <tr><td>3.</td><td>Phosphate (as P2O5) on dry basis</td><td>60.00% Min.</td></tr>
+  <tr><td>4.</td><td>Loss on Drying 105oC for 4Hrs.</td><td>0.5% Max.</td></tr>
+  <tr><td>5.</td><td>Chloride (as cl)</td><td>0.06 % Max.</td></tr>
+  <tr><td>6.</td><td>Clarity of 10% sol.</td><td>Clear and Colorless</td></tr>
+  <tr><td>7.</td><td>Iron as fe</td><td>0.001% Max.</td></tr>
+  <tr><td>8.</td><td>Sulphate as (SO4)</td><td>0.002% Max.</td></tr>
+  <tr><td>9.</td><td>Assay (on dry basis)</td><td>95.00 % Min.</td></tr>
+</table>
+      </div><!-- /.col-12 -->
     </div><!-- /.row -->
   </div><!-- /.container -->
 </section>

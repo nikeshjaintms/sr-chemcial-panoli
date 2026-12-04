@@ -121,6 +121,10 @@
                                             Di Potassium Phosphate</a> 
                                         </li>
                                         <li class="nav-item has-dropdown">
+                                            <a href="{{route('tri_potassium_phosphate')}}" class="nav-item-link">
+                                            Tri Potassium Phosphate</a> 
+                                        </li>
+                                        <li class="nav-item has-dropdown">
                                             <a href="{{route('tetra_potassium_pyro_phosphate')}}" class="nav-item-link">Tetra Potassium Pyro Phosphate
                                             </a>                                        
                                         </li>

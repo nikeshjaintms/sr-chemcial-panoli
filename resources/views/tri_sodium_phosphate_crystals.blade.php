@@ -1,4 +1,4 @@
-@extends('layouts.layout')
+﻿@extends('layouts.layout')
 
 @section('seo')
     <title>Tri-Sodium Phosphate (TSP) Crystals Manufacturer</title>
@@ -17,7 +17,7 @@
     page title 
 =========================== -->
 <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-    <div class="bg-img"><img src="assets/images/" alt="background"></div>
+    <div class="bg-img"><img src="{{ asset('assets/images/product-banner-bg.svg') }}" alt="background"></div>
       <div class="container">
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
@@ -60,13 +60,9 @@
           <div class="pricing-widget-layout1 mb-30">
             <h5 class="pricing-title">Product Details:</h5>
             <ul class="pricing-list list-unstyled mb-0">
-              <li><span> Purity</span><span>99%</span></li>
-              <li><span> Form </span><span>Other</span></li>
-              <li><span> Solubility</span><span>Clear</span></li>
-              <li><span> Storage</span><span>Room Temperature </span></li>
-              <li><span> Classification</span><span>Inorganic Chemicals </span></li>              
-              <li><span> Chemical Name</span><span>Tri Sodium<br>Phosphate Dodeca </span></li>
-              <li><span> Other Names</span><span> TSPP</span></li>
+              <li><span>Chemical Formula :</span><span> Na3HPO4.12H2O</span></li>
+              <li><span>Molecular Weight :</span><span> 380 g/ Mol</span></li>
+              <li><span>Grade :</span><span> Pure &amp; Technical</span></li>
             </ul>
           </div> 
           <button type="submit" class="btn btn-secondary btn-block btn-xhight" style="margin-top:-70px;">
@@ -241,6 +237,44 @@
           </tr>
         </table>
       </div><!-- /.col-12 --> 
+
+      <div class="col-12 fancybox-container" id="product-specifications">
+        <h6 class="heading-title color-white">Product Specifications</h6>
+        <table>
+          <tr><td>Product Name</td><td>Tri Sodium Phosphate Dodecahydrate.</td></tr>
+          <tr><td>Other Names</td><td>Tri Sodium Orthophosphate Dodecahydrate, Sodium Phosphate tribasic Dodecahydrate.</td></tr>
+          <tr><td>Chemical Formula</td><td>Na3HPO4.12H2O</td></tr>
+          <tr><td>Molecular Weight</td><td>380 g/ Mol</td></tr>
+        </table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Pure Grade Specifications</h6>
+<table>
+  <tr><th>Sr. no.</th><th>Parameters</th><th>Specification</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White Crystals</td></tr>
+  <tr><td>1.</td><td>Matter insoluble in water, percent by mass.</td><td>0.01 Max.</td></tr>
+  <tr><td>2.</td><td>Phosphate (as P2O5)</td><td>18.00 % Min.</td></tr>
+  <tr><td>3.</td><td>Free Sodium Hydroxide (as NaOH)</td><td>2.5 % Max.</td></tr>
+  <tr><td>4.</td><td>Soluble Iron Compounds (as Fe)</td><td>0.001% Max.</td></tr>
+  <tr><td>5.</td><td>Nitrogen Compound (as N)</td><td>0.001% Max.</td></tr>
+  <tr><td>6.</td><td>Sulphate (as SO4)</td><td>0.002% Max.</td></tr>
+  <tr><td>7.</td><td>Arsenic (As2O3)</td><td>0.0005% Max.</td></tr>
+  <tr><td>8.</td><td>Heavy Metals (as Pb</td><td>0.001% Max.</td></tr>
+  <tr><td>9.</td><td>Soluble Silica (as SiO2)</td><td>0.05% Max.</td></tr>
+  <tr><td>10.</td><td>Chloride (as Cl)</td><td>0.01% Max.</td></tr>
+</table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Technical Grade Specifications</h6>
+<table>
+  <tr><th>Sr. no.</th><th>Parameters</th><th>Specification</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White fine Crystals.</td></tr>
+  <tr><td>2.</td><td>Matter insoluble in water, percent by mass.</td><td>0.20 Max.</td></tr>
+  <tr><td>3.</td><td>Phosphate (as P2O5) percent by mass.</td><td>17.00 Min.</td></tr>
+  <tr><td>4.</td><td>Carbonate (as Na2CO3) percent by mass.</td><td>0.90 Max.</td></tr>
+  <tr><td>5.</td><td>Free Sodium hydroxide (as NaOH) percent by mass</td><td>03.5 Max.</td></tr>
+  <tr><td>6.</td><td>Total Alkalinity (as NaOH) percent by mass.</td><td>4.5 Max.</td></tr>
+  <tr><td>7.</td><td>Soluble Iron Compounds (as Fe), percent by mass.</td><td>0.009 Max.</td></tr>
+  <tr><td>8.</td><td>Chloride (as Cl) percent by mass.</td><td>0.1 Max.</td></tr>
+  <tr><td>9.</td><td>Sulphate as SO4</td><td>0.005% Max.</td></tr>
+</table>
+      </div><!-- /.col-12 -->
     </div><!-- /.row -->
   </div><!-- /.container -->
 </section>

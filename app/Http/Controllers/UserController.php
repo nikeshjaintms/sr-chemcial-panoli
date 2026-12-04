@@ -105,6 +105,10 @@ class UserController extends Controller
     {
         return view('mono_potassium_phosphate');
     }
+    public function tri_potassium_phosphate(Request $request)
+    {
+        return view('tri_potassium_phosphate');
+    }
 
     public function ammonium_phosphate(Request $request)//sub products of ammonium phosphate
     {

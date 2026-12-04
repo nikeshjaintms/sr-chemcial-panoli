@@ -38,6 +38,7 @@ Route::controller(App\Http\Controllers\UserController::class)->group(function() 
     Route::get('/tetra-potassium-pyro-phosphate', 'tetra_potassium_pyro_phosphate')->name('tetra_potassium_pyro_phosphate');
     Route::get('/di-potassium-phosphate', 'di_potassium_phosphate')->name('di_potassium_phosphate');
     Route::get('/mono-potassium-phosphate', 'mono_potassium_phosphate')->name('mono_potassium_phosphate');
+    Route::get('/tri-potassium-phosphate', 'tri_potassium_phosphate')->name('tri_potassium_phosphate');
 
      // subproducts of Ammonium
     Route::get('/ammonium-phosphate', 'ammonium_phosphate')->name('ammonium_phosphate');

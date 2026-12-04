@@ -58,13 +58,9 @@
           <div class="pricing-widget-layout1 mb-30">
             <h5 class="pricing-title">Product Details:</h5>
             <ul class="pricing-list list-unstyled mb-0">
-              <li><span> Ph Level </span><span> 4.3 to 4.7 </span></li>
-              <li><span> Other Names </span><span> Sodium Dihydrogen Phosphate </span></li>
-              <li><span> Solubility </span><span>  Clear </span></li>
-              <li><span> Storage </span><span> Room Temperature </span></li>
-              <li><span> Purity </span><span> 99% </span></li>
-              <li><span> Form </span><span> Other </span></li>
-              <li><span> Classification </span><span> Inorganic Chemicals </span></li>
+              <li><span>Chemical Formula :</span><span> NaH2PO4.2H2O</span></li>
+              <li><span>Molecular Weight :</span><span> 156 g/ Mol</span></li>
+              <li><span>Grade :</span><span> Pure &amp; Technical</span></li>
             </ul>
           </div> 
           <button type="submit" class="btn btn-secondary btn-block btn-xhight" style="margin-top:-70px;">
@@ -234,6 +230,43 @@
           </tr>
         </table>
       </div><!-- /.col-12 -->      
+
+      <div class="col-12 fancybox-container" id="product-specifications">
+        <h6 class="heading-title color-white">Product Specifications</h6>
+        <table>
+          <tr><td>Product Name</td><td>Mono Sodium Phosphate, Crystal.</td></tr>
+          <tr><td>Other Names</td><td>Sodium dihydrogen phosphate dihydrate ,Monobasic     sodium phosphate dihydrate, Sodium phosphate monobasic dihydrate,</td></tr>
+          <tr><td>Chemical Formula</td><td>NaH2PO4.2H2O</td></tr>
+          <tr><td>Molecular Weight</td><td>156 g/ Mol</td></tr>
+        </table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Pure Grade Specifications</h6>
+<table>
+  <tr><th>Sr. No.</th><th>Parameters</th><th>Specification</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White crystals.</td></tr>
+  <tr><td>2.</td><td>Loss on drying, percent by mass.</td><td>10.0 to 15.0</td></tr>
+  <tr><td>3.</td><td>pH of 2 % Sol.</td><td>4.0 – 5.0</td></tr>
+  <tr><td>4.</td><td>Phosphate as P2O5</td><td>44.00% Min.</td></tr>
+  <tr><td>5.</td><td>Clarity of 10% Sol.</td><td>Clear and colourless</td></tr>
+  <tr><td>6.</td><td>Chlorides (as Cl), percent by mass.</td><td>0.005% Min.</td></tr>
+  <tr><td>7.</td><td>Sulphate (as SO4), percent by mass.</td><td>0.001 % Min.</td></tr>
+  <tr><td>8.</td><td>Arsenic (as As2O3), percent by mass.</td><td>0.0003 Max.</td></tr>
+  <tr><td>9.</td><td>Heavy metals (as Pb), percent by mass.</td><td>0.001 Max.</td></tr>
+  <tr><td>10.</td><td>Iron (as fe) percent by mass.</td><td>0.005 Max.</td></tr>
+  <tr><td>11.</td><td>Assay</td><td>98 to 102 %</td></tr>
+</table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Technical Grade Specifications</h6>
+<table>
+  <tr><th>Sr. No.</th><th>Parameters</th><th>Specification</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White crystals.</td></tr>
+  <tr><td>2.</td><td>Loss on drying, percent by mass.</td><td>10.0 to 15.0</td></tr>
+  <tr><td>3.</td><td>pH of 2 % Sol.</td><td>4.0 – 5.0</td></tr>
+  <tr><td>4.</td><td>Phosphate as P2O5</td><td>44.00% Min.</td></tr>
+  <tr><td>5.</td><td>Clarity of 10% Sol.</td><td>Clear and colourless</td></tr>
+  <tr><td>6.</td><td>Chlorides (as Cl)</td><td>500 ppm Min.</td></tr>
+  <tr><td>7.</td><td>Sulphate (as SO4), percent by mass.</td><td>0.001 % Min.</td></tr>
+  <tr><td>8.</td><td>Assay</td><td>98 to 102 %</td></tr>
+</table>
+      </div><!-- /.col-12 -->
     </div><!-- /.row -->
   </div><!-- /.container -->
 </section>

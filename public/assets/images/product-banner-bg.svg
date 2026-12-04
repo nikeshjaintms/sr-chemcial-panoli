@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b264f"/>
+      <stop offset="55%" stop-color="#273c75"/>
+      <stop offset="100%" stop-color="#3b5284"/>
+    </linearGradient>
+    <pattern id="hexPattern" width="96" height="84" patternUnits="userSpaceOnUse">
+      <path d="M24 0 L72 0 L96 42 L72 84 L24 84 L0 42 Z" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="360" fill="url(#bgGrad)"/>
+  <rect width="1440" height="360" fill="url(#hexPattern)"/>
+  <!-- Subtle molecular nodes on left -->
+  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+    <line x1="110" y1="90" x2="180" y2="135"/>
+    <line x1="180" y1="135" x2="150" y2="220"/>
+    <line x1="180" y1="135" x2="260" y2="110"/>
+    <line x1="260" y1="110" x2="310" y2="180"/>
+    <circle cx="110" cy="90" r="8" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="180" cy="135" r="12" fill="#f4572e" fill-opacity="0.35" stroke="#f4572e" stroke-opacity="0.5"/>
+    <circle cx="150" cy="220" r="7" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="260" cy="110" r="9" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="310" cy="180" r="6" fill="#ffffff" fill-opacity="0.12"/>
+  </g>
+  <!-- Subtle molecular nodes on right -->
+  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+    <line x1="1160" y1="100" x2="1240" y2="150"/>
+    <line x1="1240" y1="150" x2="1330" y2="115"/>
+    <line x1="1240" y1="150" x2="1210" y2="235"/>
+    <line x1="1210" y1="235" x2="1295" y2="260"/>
+    <circle cx="1160" cy="100" r="7" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="1240" cy="150" r="13" fill="#f4572e" fill-opacity="0.35" stroke="#f4572e" stroke-opacity="0.5"/>
+    <circle cx="1330" cy="115" r="8" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="1210" cy="235" r="9" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="1295" cy="260" r="6" fill="#ffffff" fill-opacity="0.12"/>
+  </g>
+</svg>

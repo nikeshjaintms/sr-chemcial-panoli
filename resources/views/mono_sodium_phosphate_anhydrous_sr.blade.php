@@ -59,13 +59,9 @@
           <div class="pricing-widget-layout1 mb-30">
             <h5 class="pricing-title">Product Details:</h5>
             <ul class="pricing-list list-unstyled mb-0">
-              <li><span> Purity</span><span>98%</span></li>
-              <li><span> Form </span><span>Powder</span></li>
-              <li><span> Solubility</span><span>Clear</span></li>
-              <li><span> Other Names</span><span>  Sodium Dihydrogen Phosphate</span></li>
-              <li><span> Storage</span><span>Room Temperature </span></li>
-              <li><span> Classification</span><span>Inorganic Chemicals </span></li>              
-              <li><span> Chemical Name</span><span>  Mono Sodium <br>Phosphate Anhydrous</span></li>
+              <li><span>Chemical Formula :</span><span> NaH2PO4.</span></li>
+              <li><span>Molecular Weight :</span><span> 120 g/mol</span></li>
+              <li><span>Grade :</span><span> Pure &amp; Technical</span></li>
             </ul>
           </div> 
           <button type="submit" class="btn btn-secondary btn-block btn-xhight" style="margin-top:-70px;">
@@ -234,6 +230,41 @@
           </tr>
         </table>
       </div><!-- /.col-12 --> 
+
+      <div class="col-12 fancybox-container" id="product-specifications">
+        <h6 class="heading-title color-white">Product Specifications</h6>
+        <table>
+          <tr><td>Product Name</td><td>Mono Sodium Phosphate, Anhydrous.</td></tr>
+          <tr><td>Other Names</td><td>Sodium Dihydrogen Phosphate, Monobasic Sodium Phosphate.</td></tr>
+          <tr><td>Chemical Formula</td><td>NaH2PO4.</td></tr>
+          <tr><td>Molecular Weight</td><td>120 g/mol</td></tr>
+        </table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Pure Grade Specifications</h6>
+<table>
+  <tr><th>Sr.No.</th><th>Tests</th><th>Specification</th></tr>
+  <tr><td>1.</td><td>Appearance</td><td>White fine Powder</td></tr>
+  <tr><td>2.</td><td>pH of 2% w/v Sol.</td><td>4.00 to 5.00</td></tr>
+  <tr><td>3.</td><td>Clarity of 10% Sol.</td><td>Clear and Colorless</td></tr>
+  <tr><td>4.</td><td>Loss on drying at 105oC for 3 hrs.</td><td>0.5% Max.</td></tr>
+  <tr><td>5.</td><td>Phosphate as P2O5</td><td>58.00% Min.</td></tr>
+  <tr><td>6.</td><td>Chloride as CL</td><td>0.01% Max.</td></tr>
+  <tr><td>7.</td><td>Sulphate as SO4</td><td>0.002% Max.</td></tr>
+  <tr><td>8.</td><td>Arsenic as As</td><td>0.0008 % Max.</td></tr>
+  <tr><td>9.</td><td>Iron as Fe</td><td>0.002% Max.</td></tr>
+  <tr><td>10.</td><td>Heavy Metals as Pb</td><td>0.001% Max.</td></tr>
+  <tr><td>5.</td><td>Assay on dry basis</td><td>99.00% min.</td></tr>
+</table>
+        <h6 class="heading-title color-white" style="margin-top:20px;">Technical Grade Specifications</h6>
+<table>
+  <tr><th>1.</th><th>Description</th><th>White fine Powder</th></tr>
+  <tr><td>2.</td><td>pH of 2% Sol.</td><td>4.0 to 4.8</td></tr>
+  <tr><td>3.</td><td>Clarity of 10% Sol.</td><td>Clear.</td></tr>
+  <tr><td>4.</td><td>Loss on drying</td><td>0.5% min.</td></tr>
+  <tr><td>5.</td><td>P2O5</td><td>58.0% Min.</td></tr>
+  <tr><td>6.</td><td>Chlorides as Cl</td><td>500 ppm Min.</td></tr>
+  <tr><td>7.</td><td>Assay</td><td>98.5% Min.</td></tr>
+</table>
+      </div><!-- /.col-12 -->
     </div><!-- /.row -->
   </div><!-- /.container -->
 </section>
